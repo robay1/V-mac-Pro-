@@ -1,0 +1,8 @@
+
+{
+  "name": "V-MAC Veterinary Medicine & Animal Welfare Club",
+  "description": "A professional veterinary club website featuring a notice board, gallery, committee management, and articles with a secure admin panel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
